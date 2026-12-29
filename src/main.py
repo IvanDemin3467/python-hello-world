@@ -18,7 +18,7 @@ app = FastAPI(lifespan=lifespan)
 
 @app.get("/", response_class=PlainTextResponse)
 async def root() -> str:
-    return "hello world V4\n"
+    return "hello world V7\n"
 
 
 @app.get("/health", response_class=PlainTextResponse)
